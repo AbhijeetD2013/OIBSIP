@@ -1,0 +1,1 @@
+Place Advertising.csv in this folder. Required columns: TV, Radio, Newspaper, Sales. See the project README for setup instructions.
